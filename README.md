@@ -9,7 +9,7 @@ English · **[Русский](README.ru.md)**
 Dictation for Mac. Hold a key, say what you think, and the text appears wherever your cursor is.
 Speech is recognised right on your Mac: no subscription, and your voice is never sent to someone else's server.
 
-<a href="https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg">
+<a href="https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/download-dark-en.svg">
     <img alt="Download crux for Mac" src="docs/images/download-light-en.svg" height="64">
@@ -17,7 +17,7 @@ Speech is recognised right on your Mac: no subscription, and your voice is never
 </a>
 
 One file, ready to install. For Macs with an Apple chip (M1 or later) and macOS 13 or later.<br>
-Version 0.2.0 (110) · [What's new](https://github.com/koffcheck/crux-releases/releases/latest)
+Version 0.2.0 (110) · [What's new](https://github.com/koffcheck/crux-dictation/releases/latest)
 
 [Install](#install) · [First run](#first-run) · [Features](#features) · [Models](#models) · [FAQ](#faq)
 
@@ -32,7 +32,7 @@ Version 0.2.0 (110) · [What's new](https://github.com/koffcheck/crux-releases/r
 
 **You need** a Mac with an Apple chip (M1, M2, M3, M4 or later) and macOS 13 Ventura or later. To check: Apple menu  → About This Mac, the "Chip" line should start with "Apple".
 
-1. **[Download crux](https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg)**. The file `crux.dmg` appears in your Downloads folder.
+1. **[Download crux](https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg)**. The file `crux.dmg` appears in your Downloads folder.
 2. Open `crux.dmg` and drag **crux** into **Applications**.
 3. Open crux from Applications or with Spotlight (⌘ Space, type "crux").
 
@@ -129,12 +129,12 @@ Open crux: the recording is in the history as a card. Recognise it again from th
 Try the Fast model in Settings → Recognition. On a Mac with 8 GB of memory, close heavy apps while dictating.
 
 **How do I update crux?**
-[Download the latest version](https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg), open the file and drag crux into Applications again, choosing "Replace". Models, history and settings are kept.
+[Download the latest version](https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg), open the file and drag crux into Applications again, choosing "Replace". Models, history and settings are kept.
 
 **How do I uninstall crux?**
 Quit it from the menu bar icon → "Quit", then drag crux from Applications to the Trash. To also remove models and history, delete the folder `~/Library/Containers/com.antonsannikov.crux`.
 
-**Found a bug?** Open an [issue](https://github.com/koffcheck/crux-releases/issues/new/choose) with your macOS version, Mac model, the recognition model you use and the steps to reproduce it. Look through the diagnostic summary from Settings before you attach it: it contains technical details and file paths.
+**Found a bug?** Open an [issue](https://github.com/koffcheck/crux-dictation/issues/new/choose) with your macOS version, Mac model, the recognition model you use and the steps to reproduce it. Look through the diagnostic summary from Settings before you attach it: it contains technical details and file paths.
 
 ## Third-party components
 

@@ -9,7 +9,7 @@
 Диктовка для Mac. Зажмите клавишу, скажите мысль — текст появится там, где стоит курсор.
 Речь распознаётся прямо на вашем Mac: без подписки и без отправки голоса на чужие серверы.
 
-<a href="https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg">
+<a href="https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/download-dark.svg">
     <img alt="Скачать crux для Mac" src="docs/images/download-light.svg" height="64">
@@ -17,7 +17,7 @@
 </a>
 
 Один файл, готовый к установке. Для Mac с процессором Apple (M1 и новее) и macOS 13 или новее.<br>
-Версия 0.2.0 (110) · [Что нового](https://github.com/koffcheck/crux-releases/releases/latest)
+Версия 0.2.0 (110) · [Что нового](https://github.com/koffcheck/crux-dictation/releases/latest)
 
 [Установка](#установка) · [Первая настройка](#первая-настройка) · [Возможности](#возможности) · [Модели](#модели) · [Вопросы](#частые-вопросы)
 
@@ -32,7 +32,7 @@
 
 **Что нужно:** Mac с процессором Apple (M1, M2, M3, M4 и новее) и macOS 13 Ventura или новее. Чтобы проверить: меню  → «Об этом Mac», строка «Чип» должна начинаться с «Apple».
 
-1. **[Скачайте crux](https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg)**. Файл `crux.dmg` появится в папке «Загрузки».
+1. **[Скачайте crux](https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg)**. Файл `crux.dmg` появится в папке «Загрузки».
 2. Откройте `crux.dmg` и перетащите значок **crux** в папку **«Программы»**.
 3. Откройте crux из папки «Программы» или через Spotlight (⌘ Пробел, наберите «crux»).
 
@@ -143,12 +143,12 @@
 Попробуйте модель «Быстрая» в Настройки → Распознавание. На Mac с 8 ГБ памяти закройте тяжёлые приложения во время диктовки.
 
 **Как обновить crux.**
-[Скачайте последнюю версию](https://github.com/koffcheck/crux-releases/releases/latest/download/crux.dmg), откройте файл и снова перетащите crux в «Программы», выбрав «Заменить». Модели, история и настройки сохранятся.
+[Скачайте последнюю версию](https://github.com/koffcheck/crux-dictation/releases/latest/download/crux.dmg), откройте файл и снова перетащите crux в «Программы», выбрав «Заменить». Модели, история и настройки сохранятся.
 
 **Как удалить crux.**
 Закройте его через значок в строке меню → «Выход», перетащите crux из «Программ» в Корзину. Чтобы удалить ещё и модели с историей, удалите папку `~/Library/Containers/com.antonsannikov.crux`.
 
-**Нашли ошибку?** Создайте [issue](https://github.com/koffcheck/crux-releases/issues/new/choose): версия macOS, модель Mac, выбранная модель распознавания и шаги, как повторить. Диагностическую сводку из настроек перед отправкой просмотрите: в ней есть технические сведения и пути к файлам.
+**Нашли ошибку?** Создайте [issue](https://github.com/koffcheck/crux-dictation/issues/new/choose): версия macOS, модель Mac, выбранная модель распознавания и шаги, как повторить. Диагностическую сводку из настроек перед отправкой просмотрите: в ней есть технические сведения и пути к файлам.
 
 ## Сторонние компоненты
 
